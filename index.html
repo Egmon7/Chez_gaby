@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chez Gaby — Restaurant Kinshasa</title>
+    <meta
+      name="description"
+      content="Chez Gaby — cuisine lusitanienne, viandes et fruits de mer à Kinshasa / Gombe. Réservez votre table."
+    />
+    <link rel="icon" href="images/logo1.png" type="image/png" />
+    <meta property="og:title" content="Chez Gaby — Restaurant Kinshasa" />
+    <meta
+      property="og:description"
+      content="Cuisine lusitanienne, cave à vins et accueil d'exception au cœur de la Gombe."
+    />
+    <meta property="og:image" content="images/hero.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="theme-gaby">
+    <header class="site-header site-header--green" aria-label="Navigation principale">
+      <button
+        class="icon-button icon-button--box"
+        id="nav-toggle"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a class="brand" href="#accueil">Chez Gaby</a>
+      <a class="reserve-link" href="#reservation">Réservation</a>
+    </header>
+
+    <nav class="site-nav" id="site-nav" aria-label="Menu mobile" hidden>
+      <button class="site-nav__backdrop" type="button" aria-label="Fermer le menu" data-nav-close></button>
+      <div class="site-nav__panel">
+        <a class="site-nav__brand" href="#accueil" aria-label="Chez Gaby">
+          <img src="images/logo2.png" alt="Chez Gaby" width="140" height="140" />
+        </a>
+        <a class="site-nav__link" href="menu.html">Notre menu</a>
+        <a class="site-nav__link" href="#reservation">Réservation</a>
+      </div>
+    </nav>
+
+    <main>
+      <section id="accueil" class="hero stack-section" aria-label="Chez Gaby — Restaurant">
+        <img class="hero__media" src="images/hero.jpg" alt="Salle du restaurant Chez Gaby" width="1920" height="1080" decoding="async" fetchpriority="high" />
+        <div class="hero__shade" aria-hidden="true"></div>
+        <a class="hero__scroll hero__scroll--ring" href="#apropos" aria-label="Défiler vers À propos">
+          <svg class="hero__scroll-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </section>
+
+      <section id="apropos" class="about stack-section">
+        <div class="section-inner about__inner about__split">
+          <div class="about__intro">
+            <p class="about__eyebrow">Bienvenue chez Gaby</p>
+            <h2>L'âme du lieu</h2>
+            <ul class="about__highlights about__highlights--stack" aria-label="Nos atouts">
+              <li>Cuisine lusitanienne</li>
+              <li>Cave à vins &amp; cigares</li>
+              <li>Accueil personnalisé</li>
+            </ul>
+          </div>
+          <div class="about__body">
+            <p class="about__text">
+              Gabriel Sousa Rosa garde ses aficionados en ville, sans faire d’esbroufe ou de tape-à-l’œil inutile, depuis des décennies. En plus d’une cuisine lusitanienne largement appréciée (pour ses viandes et fruits de mer), le cadre est très plaisant. C’est aussi un service et un sens de l’accueil incomparables. Avec Gaby himself qui vient vous saluer, et un petit cognac ou autre alcool maison pour finir en beauté. Et ça, ça n’a pas de prix. Belle cave à vins et cigares en option. Bon coin à Kinshasa, recommandé pour un repas en famille ou pour une sortie en couple.
+            </p>
+            <a class="about__cta about__cta--line" href="#menu">Explorer la carte →</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="page-content">
+        <section id="menu" class="menu-section">
+          <div class="section-inner">
+            <p class="menu__eyebrow">Notre carte</p>
+            <h2>Explorer notre menu</h2>
+
+            <div class="menu-simple" aria-label="Aperçu de la carte">
+              <div class="menu-simple__grid">
+                <div class="menu-simple__col">
+                  <h3>Entrées</h3>
+                  <ul>
+                    <li>Cossa / Gambas Croquant</li>
+                    <li>Crème de cossa</li>
+                    <li>Noix de Saint-Jacques au porc ibérique</li>
+                    <li>Salade grecque à la feta</li>
+                    <li>Caviar</li>
+                  </ul>
+                </div>
+                <div class="menu-simple__col">
+                  <h3>Coups de cœur</h3>
+                  <p class="menu-simple__sub">Poissons</p>
+                  <ul>
+                    <li>Dorade braisée · Bar braisé</li>
+                    <li>Sole d'Ostende · Jeune capitaine</li>
+                  </ul>
+                  <p class="menu-simple__sub">Volailles</p>
+                  <ul>
+                    <li>Magret de canard · Poussin braisé</li>
+                  </ul>
+                </div>
+                <div class="menu-simple__col">
+                  <h3>Viandes</h3>
+                  <ul>
+                    <li>Entrecôte de Belgique · Tomahawk de porc</li>
+                    <li>Tomahawk de bœuf · Wagyu 0,200 g</li>
+                    <li>Souris d'agneau · Gigot d'agneau</li>
+                    <li>Côte à l'os · T-bone</li>
+                  </ul>
+                </div>
+                <div class="menu-simple__col">
+                  <h3>Fruits de mer</h3>
+                  <ul>
+                    <li>Plateau de fruits de mer · Homard</li>
+                    <li>Riz aux gambas · Pieuvre à la Lorena</li>
+                    <li>Pince royale de crabe</li>
+                    <li>Saint-Jacques façon Nathalie</li>
+                    <li>Spaghetti Léoncy · Tagliatelle Pitchou</li>
+                  </ul>
+                </div>
+              </div>
+              <a class="menu-simple__cta" href="menu.html">Voir notre menu complet</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="signature">
+          <div class="section-inner">
+            <h2>Plats signature</h2>
+            <div class="signature-grid">
+              <img class="signature-grid__large" src="images/plat1.jpg" alt="Plat signature Chez Gaby" />
+              <img src="images/plat2.jpeg" alt="Viande grillée Chez Gaby" />
+              <img src="images/plat3.jpeg" alt="Fruits de mer Chez Gaby" />
+              <img src="images/plat4.jpeg" alt="Poisson braisé Chez Gaby" />
+            </div>
+          </div>
+        </section>
+
+        <section id="reservation" class="reservation reservation--split">
+          <div class="section-inner reservation__inner section-inner--wide">
+            <header class="reservation__header reservation__header--left">
+              <p class="reservation__eyebrow">Réservation</p>
+              <h2>Votre table à la Gombe</h2>
+            </header>
+            <div class="reservation__layout reservation__layout--reverse">
+              <form class="booking-form booking-form--dark">
+                <p class="booking-form__title">Votre table vous attend</p>
+                <p class="booking-form__hint">La réservation s'envoie par WhatsApp au restaurant.</p>
+                <div class="booking-form__grid">
+                  <label class="booking-field">
+                    <span>Date</span>
+                    <input type="date" name="booking-date" required />
+                  </label>
+                  <label class="booking-field">
+                    <span>Heure</span>
+                    <input type="time" name="booking-time" value="18:00" required />
+                  </label>
+                  <label class="booking-field">
+                    <span>Nom</span>
+                    <input type="text" name="booking-name" placeholder="Votre nom" required />
+                  </label>
+                  <label class="booking-field">
+                    <span>Personnes</span>
+                    <select name="booking-guests" required>
+                      <option>2 personnes</option>
+                      <option>3 personnes</option>
+                      <option>4 personnes</option>
+                      <option>5 personnes</option>
+                      <option>6+ personnes</option>
+                    </select>
+                  </label>
+                  <label class="booking-field booking-field--wide">
+                    <span>Demandes spéciales</span>
+                    <textarea name="booking-notes" rows="2" placeholder="Allergies, occasion…"></textarea>
+                  </label>
+                </div>
+                <button class="booking-form__submit booking-form__submit--gold" type="submit">Confirmer la réservation</button>
+              </form>
+
+              <aside class="contact-panel contact-panel--plain" aria-label="Coordonnées">
+                <ul class="contact-list">
+                  <li class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z" />
+                        <circle cx="12" cy="10" r="2.4" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>Adresse</strong>
+                      <p>Avenue Roi Baudouin, 26<br />Kinshasa / Gombe</p>
+                      <a
+                        class="contact-maps-link"
+                        href="https://www.google.com/maps/search/?api=1&query=Chez+Gaby+Avenue+Roi+Baudouin+26+Kinshasa+Gombe"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Ouvrir dans Maps →</a
+                      >
+                    </div>
+                  </li>
+                  <li class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <circle cx="12" cy="12" r="8.5" />
+                        <path d="M12 7.5V12l3 2" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>Horaires</strong>
+                      <p>
+                        Lundi – Dimanche<br />
+                        Déjeuner : 12h – 15h<br />
+                        Dîner : 18h – 23h<br />
+                        <em>Cave à vins et cigares sur place</em>
+                      </p>
+                    </div>
+                  </li>
+                  <li class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M6.5 4h3l1.6 4.2-2.1 1.5a12.5 12.5 0 0 0 5.3 5.3l1.5-2.1L20 14.5V17.5A2 2 0 0 1 18.2 19.5 16 16 0 0 1 4.5 5.8 2 2 0 0 1 6.5 4Z" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>Réservation</strong>
+                      <p><a href="tel:+243819976959">+243 819 976 959</a></p>
+                    </div>
+                  </li>
+                  <li class="contact-item">
+                    <span class="contact-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M4 6.5h16v11H4z" />
+                        <path d="m4 7 8 6 8-6" />
+                      </svg>
+                    </span>
+                    <div>
+                      <strong>E-mail</strong>
+                      <p><a href="mailto:restogabygabriel@gmail.com">restogabygabriel@gmail.com</a></p>
+                    </div>
+                  </li>
+                </ul>
+              </aside>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner site-footer__inner">
+        <img class="site-footer__logo" src="images/logo1.png" alt="Chez Gaby" width="72" height="72" />
+        <p class="site-footer__brand">Chez Gaby</p>
+        <p class="site-footer__copy">© <span id="footer-year"></span> Chez Gaby · Kinshasa</p>
+        <p class="site-footer__address">Avenue Roi Baudouin, 26 — Gombe</p>
+        <div class="site-footer__links">
+          <a href="tel:+243819976959">+243 819 976 959</a>
+          <a href="https://www.instagram.com/restochezgabykinshasa/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/1510535262509885" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="menu.html">Notre menu</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="site-config.js"></script>
+    <script src="booking.js"></script>
+    <script src="social-float.js"></script>
+    <script src="nav.js"></script>
+    <script>
+      document.getElementById("footer-year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
